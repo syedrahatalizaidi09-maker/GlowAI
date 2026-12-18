@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.GlowAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E0E13</item>
+        <item name="android:statusBarColor">#0E0E13</item>
+        <item name="android:navigationBarColor">#121219</item>
+    </style>
+</resources>
